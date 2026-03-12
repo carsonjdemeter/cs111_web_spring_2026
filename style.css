@@ -1,0 +1,26 @@
+/*
+style.css
+demonstrates basic CSS rules
+Updated by Carson 12 march 2026
+Changed font, font sizes, background color
+New fomatting item is to underline the headers
+*/
+
+h1 {
+ font-family: "Cambria", bold, serif;
+ color: #29728f;
+ font-size:28pt;
+ text-decoration: underline
+}
+
+p {
+ color:#02111c;
+ font-size:14pt;
+}
+ol {
+ font-family: "Cambria", bold, serif;
+}
+
+body {
+ background-color: #a2dbd3;
+}
